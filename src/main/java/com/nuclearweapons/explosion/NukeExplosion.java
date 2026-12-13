@@ -95,7 +95,7 @@ public class NukeExplosion {
                         } else if (state.is(Blocks.STONE) || state.is(Blocks.DEEPSLATE)
                                 || state.is(Blocks.ANDESITE) || state.is(Blocks.GRANITE)
                                 || state.is(Blocks.DIORITE) || state.is(Blocks.TUFF)
-                                || state.is(Blocks.COBBLESTONE) || state.is(Blocks.DEEPSLATE_COBBLESTONE)) {
+                                || state.is(Blocks.COBBLESTONE)) {
                             level.setBlock(bp, Blocks.SMOOTH_BASALT.defaultBlockState(), 2);
                         } else {
                             level.removeBlock(bp, false);

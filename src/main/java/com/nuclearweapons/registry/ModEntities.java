@@ -16,7 +16,7 @@ public class ModEntities {
 
     public static final RegistryObject<EntityType<MissileEntity>> MISSILE =
         ENTITY_TYPES.register("missile", () -> EntityType.Builder
-            .of(MissileEntity::new, MobCategory.MISC)
+            .<MissileEntity>of(MissileEntity::new, MobCategory.MISC)
             .sized(0.6F, 0.6F)
             .clientTrackingRange(10)
             .updateInterval(3)
@@ -24,7 +24,7 @@ public class ModEntities {
 
     public static final RegistryObject<EntityType<PrimedNukeEntity>> PRIMED_NUKE =
         ENTITY_TYPES.register("primed_nuke", () -> EntityType.Builder
-            .of(PrimedNukeEntity::new, MobCategory.MISC)
+            .<PrimedNukeEntity>of(PrimedNukeEntity::new, MobCategory.MISC)
             .sized(0.98F, 0.98F)
             .clientTrackingRange(10)
             .updateInterval(10)
@@ -32,7 +32,7 @@ public class ModEntities {
 
     public static final RegistryObject<EntityType<MushroomCloudEntity>> MUSHROOM_CLOUD =
         ENTITY_TYPES.register("mushroom_cloud", () -> EntityType.Builder
-            .of(MushroomCloudEntity::new, MobCategory.MISC)
+            .<MushroomCloudEntity>of(MushroomCloudEntity::new, MobCategory.MISC)
             .sized(1.0F, 1.0F)
             .clientTrackingRange(16)
             .updateInterval(4)

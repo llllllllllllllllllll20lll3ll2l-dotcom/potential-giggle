@@ -23,7 +23,7 @@ public class PrimedNukeEntity extends Entity implements ItemSupplier {
     private int tier = 1;
     private int fuse = 100;
 
-    public PrimedNukeEntity(EntityType<? extends PrimedNukeEntity> type, Level level) {
+    public PrimedNukeEntity(EntityType<PrimedNukeEntity> type, Level level) {
         super(type, level);
     }
 

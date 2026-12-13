@@ -15,7 +15,7 @@ import net.minecraft.world.level.Level;
 public class MushroomCloudEntity extends Entity {
     private int age = 0;
 
-    public MushroomCloudEntity(EntityType<? extends MushroomCloudEntity> type, Level level) {
+    public MushroomCloudEntity(EntityType<MushroomCloudEntity> type, Level level) {
         super(type, level);
         this.noPhysics = true;
     }

@@ -21,15 +21,15 @@ public class MissileEntity extends ThrowableItemProjectile {
     private int warhead = 1;
     private int life = 0;
 
-    public MissileEntity(EntityType<? extends MissileEntity> type, Level level) {
+    public MissileEntity(EntityType<MissileEntity> type, Level level) {
         super(type, level);
     }
 
-    public MissileEntity(EntityType<? extends MissileEntity> type, LivingEntity shooter, Level level) {
+    public MissileEntity(EntityType<MissileEntity> type, LivingEntity shooter, Level level) {
         super(type, shooter, level);
     }
 
-    public MissileEntity(EntityType<? extends MissileEntity> type, double x, double y, double z, Level level) {
+    public MissileEntity(EntityType<MissileEntity> type, double x, double y, double z, Level level) {
         super(type, x, y, z, level);
     }
 

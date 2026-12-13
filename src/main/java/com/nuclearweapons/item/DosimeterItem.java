@@ -27,9 +27,13 @@ public class DosimeterItem extends Item {
         if (!level.isClientSide) {
             int soil = 0;
             BlockPos origin = player.blockPosition();
-            for (BlockPos pos : BlockPos.betweenBoxStream(origin.offset(-16, -8, -16), origin.offset(16, 8, 16))) {
-                if (level.getBlockState(pos).is(ModBlocks.RADIOACTIVE_SOIL.get())) {
-                    soil++;
+            for (int dx = -16; dx <= 16; dx++) {
+                for (int dy = -8; dy <= 8; dy++) {
+                    for (int dz = -16; dz <= 16; dz++) {
+                        if (level.getBlockState(origin.offset(dx, dy, dz)).is(ModBlocks.RADIOACTIVE_SOIL.get())) {
+                            soil++;
+                        }
+                    }
                 }
             }
             String dose = "0";
