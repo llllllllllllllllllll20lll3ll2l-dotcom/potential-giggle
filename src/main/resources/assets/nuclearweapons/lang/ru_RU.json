@@ -1,0 +1,31 @@
+{
+  "itemGroup.nuclearweapons": "Ядерное оружие",
+
+  "block.nuclearweapons.uranium_ore": "Урановая руда",
+  "block.nuclearweapons.deepslate_uranium_ore": "Глубинная урановая руда",
+  "block.nuclearweapons.nuclear_charge": "Ядерный заряд",
+  "block.nuclearweapons.thermonuclear_charge": "Термоядерный заряд",
+  "block.nuclearweapons.tsar_bomba": "Царь-бомба",
+  "block.nuclearweapons.missile_launcher": "Пусковая установка",
+  "block.nuclearweapons.radioactive_soil": "Заражённая почва",
+
+  "item.nuclearweapons.raw_uranium": "Сырой уран",
+  "item.nuclearweapons.uranium_ingot": "Урановый слиток",
+  "item.nuclearweapons.enriched_uranium": "Обогащённый уран",
+  "item.nuclearweapons.plutonium_ingot": "Плутониевый слиток",
+  "item.nuclearweapons.nuclear_core": "Ядерное ядро",
+  "item.nuclearweapons.nuclear_missile": "Ядерная ракета",
+  "item.nuclearweapons.thermonuclear_missile": "Термоядерная ракета",
+  "item.nuclearweapons.tsar_missile": "Ракета «Царь»",
+  "item.nuclearweapons.dosimeter": "Дозиметр",
+
+  "effect.nuclearweapons.radiation": "Радиация",
+
+  "msg.nuclearweapons.dosimeter": "Радиация: уровень %s (заражённых блоков рядом: %s)",
+  "msg.nuclearweapons.dosimeter_effect": "Лучевая болезнь, стадия %s",
+
+  "death.attack.nuclearweapons.nuclear_blast": "%1$s испарён ядерным взрывом",
+  "death.attack.nuclearweapons.nuclear_blast.player": "%1$s был испарён ядерным взрывом в схватке с %2$s",
+  "death.attack.nuclearweapons.radiation": "%1$s умер от лучевой болезни",
+  "death.attack.nuclearweapons.radiation.player": "%1$s умер от лучевой болезни в схватке с %2$s"
+}

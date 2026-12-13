@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "nuclearweapons:block/radioactive_soil",
+    "bottom": "nuclearweapons:block/radioactive_soil",
+    "side": "nuclearweapons:block/radioactive_soil"
+  }
+}

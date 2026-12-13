@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "nuclearweapons:nuclear_missile" },
+    { "item": "nuclearweapons:enriched_uranium" },
+    { "item": "nuclearweapons:enriched_uranium" },
+    { "item": "minecraft:gunpowder" }
+  ],
+  "result": {
+    "id": "nuclearweapons:thermonuclear_missile",
+    "count": 1
+  }
+}

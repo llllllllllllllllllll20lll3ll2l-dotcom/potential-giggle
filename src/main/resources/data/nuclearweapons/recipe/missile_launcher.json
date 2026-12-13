@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IBI",
+    "ICI",
+    "IBI"
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "B": {
+      "item": "minecraft:iron_block"
+    },
+    "C": {
+      "item": "nuclearweapons:nuclear_core"
+    }
+  },
+  "result": {
+    "id": "nuclearweapons:missile_launcher",
+    "count": 1
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "III",
+    "ICI",
+    "III"
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "C": {
+      "item": "nuclearweapons:nuclear_core"
+    }
+  },
+  "result": {
+    "id": "nuclearweapons:nuclear_charge",
+    "count": 1
+  }
+}
