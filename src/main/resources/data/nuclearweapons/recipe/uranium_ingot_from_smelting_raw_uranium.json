@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": {
+    "item": "nuclearweapons:raw_uranium"
+  },
+  "result": {
+    "id": "nuclearweapons:uranium_ingot"
+  },
+  "experience": 0.7,
+  "cookingtime": 200
+}

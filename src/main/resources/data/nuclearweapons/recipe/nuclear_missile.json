@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "nuclearweapons:nuclear_core" },
+    { "item": "minecraft:iron_ingot" },
+    { "item": "minecraft:iron_ingot" },
+    { "item": "minecraft:gunpowder" },
+    { "item": "minecraft:gunpowder" },
+    { "item": "minecraft:redstone" }
+  ],
+  "result": {
+    "id": "nuclearweapons:nuclear_missile",
+    "count": 1
+  }
+}

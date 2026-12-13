@@ -1,0 +1,29 @@
+modLoader="javafml"
+loaderVersion="[52,)"
+license="MIT"
+
+[[mods]]
+modId="nuclearweapons"
+version="${version}"
+displayName="Ядерное Оружие"
+authors="NuclearWeapons"
+description='''
+Мод на ядерное оружие для Minecraft 1.21.1.
+
+Урановая руда, обогащение, ядерные заряды, ракеты,
+пусковые установки, радиация и дозиметр.
+'''
+
+[[dependencies.nuclearweapons]]
+modId="forge"
+mandatory=true
+versionRange="[52,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.nuclearweapons]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"

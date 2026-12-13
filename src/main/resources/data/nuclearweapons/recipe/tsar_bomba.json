@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "nuclearweapons:thermonuclear_charge" },
+    { "item": "nuclearweapons:nuclear_core" },
+    { "item": "nuclearweapons:nuclear_core" },
+    { "item": "minecraft:iron_block" },
+    { "item": "minecraft:iron_block" }
+  ],
+  "result": {
+    "id": "nuclearweapons:tsar_bomba",
+    "count": 1
+  }
+}

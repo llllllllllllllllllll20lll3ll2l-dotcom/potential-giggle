@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "facing=north,loaded=false": { "model": "nuclearweapons:block/missile_launcher" },
+    "facing=south,loaded=false": { "model": "nuclearweapons:block/missile_launcher", "y": 180 },
+    "facing=west,loaded=false": { "model": "nuclearweapons:block/missile_launcher", "y": 270 },
+    "facing=east,loaded=false": { "model": "nuclearweapons:block/missile_launcher", "y": 90 },
+    "facing=north,loaded=true": { "model": "nuclearweapons:block/missile_launcher_loaded" },
+    "facing=south,loaded=true": { "model": "nuclearweapons:block/missile_launcher_loaded", "y": 180 },
+    "facing=west,loaded=true": { "model": "nuclearweapons:block/missile_launcher_loaded", "y": 270 },
+    "facing=east,loaded=true": { "model": "nuclearweapons:block/missile_launcher_loaded", "y": 90 }
+  }
+}

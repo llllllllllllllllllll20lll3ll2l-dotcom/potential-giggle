@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "nuclearweapons:nuclear_charge" },
+    { "item": "nuclearweapons:enriched_uranium" },
+    { "item": "nuclearweapons:enriched_uranium" },
+    { "item": "nuclearweapons:enriched_uranium" },
+    { "item": "nuclearweapons:enriched_uranium" }
+  ],
+  "result": {
+    "id": "nuclearweapons:thermonuclear_charge",
+    "count": 1
+  }
+}

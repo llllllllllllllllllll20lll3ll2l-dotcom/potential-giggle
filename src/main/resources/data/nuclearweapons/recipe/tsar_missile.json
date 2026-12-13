@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "nuclearweapons:thermonuclear_missile" },
+    { "item": "nuclearweapons:plutonium_ingot" },
+    { "item": "nuclearweapons:plutonium_ingot" },
+    { "item": "minecraft:iron_block" }
+  ],
+  "result": {
+    "id": "nuclearweapons:tsar_missile",
+    "count": 1
+  }
+}
