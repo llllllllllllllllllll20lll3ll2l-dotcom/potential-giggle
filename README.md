@@ -84,8 +84,15 @@
 
 * Модлоадер: Forge 52.0.53 (Minecraft 1.21.1), Java 21, ForgeGradle 7
 * Урон: кастомные типы `nuclear_blast` и `radiation` (дата-файлы)
-* Урановая руда генерируется в мире через `forge:ores` biome modifier
+* Урановая руда генерируется в мире через `forge:add_features` biome modifier
 * Текстуры генерируются скриптом `tools/gen_textures.py` (чистый Python)
+
+## Известные проблемы
+
+* **OptiFine + Forge 52.1.x = краш.** OptiFine HD U J1 конфликтует с Forge 52.1.0+:
+  `NoSuchMethodError: Direction.getUpdateOrder()` на любых block entity (ульи, спавнеры, черепа).
+  Решение: убрать OptiFine из папки модов **или** откатить Forge до 52.0.x (например 52.0.50).
+  Это ванильный баг связки OptiFine↔Forge, мод тут ни при чём.
 
 ---
 ⚠️ **Внимание:** царь-бомба разрушает огромную область — не испытывайте рядом с постройками!
