@@ -1,5 +1,6 @@
 {
-  "type": "forge:ores",
+  "type": "forge:add_features",
   "biomes": "#minecraft:is_overworld",
-  "features": "nuclearweapons:uranium_ore"
+  "features": "nuclearweapons:uranium_ore",
+  "step": "underground_ores"
 }
